@@ -1,0 +1,23 @@
+%%%%% Good retrieval questions %%%%%
+
+What gift did Harry receive on his first Christmas at Hogwarts?
+What is the name of Hagrid's dragon?
+What vault did Hagrid visit at Gringotts?
+What did Harry see in the Mirror of Erised?
+What object was being protected by Fluffy?
+How did Harry get to Platform 9¾?
+What happened during Harry's first Quidditch match?
+
+%%%%% Quote-based tests %%%%%
+
+What does Ollivander say about Harry's wand?
+What does the Sorting Hat say about Harry?
+What does Hagrid tell Harry about his parents?
+What warning does Dumbledore give about the Mirror of Erised?
+
+%%%%% Multi-hop questions %%%%%
+
+Why did Professor Snape seem suspicious throughout the book?
+Why was the Sorcerer's Stone being protected?
+How did Harry, Ron, and Hermione reach the Stone?
+Why did Quirrell want the Stone?
